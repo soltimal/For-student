@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>나의 직업 유형 테스트</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -23,7 +23,7 @@
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: 'Noto Sans KR', sans-serif;
+  font-family: 'Pretendard', sans-serif;
   min-height: 100vh;
   display: flex;
   align-items: center;
@@ -69,10 +69,11 @@ body::before {
 }
 
 .intro-title {
-  font-family: 'Bebas Neue', cursive;
-  font-size: clamp(4rem, 13vw, 7rem);
-  line-height: 0.92;
-  letter-spacing: 0.02em;
+  font-family: 'Pretendard', sans-serif;
+  font-size: clamp(3.5rem, 13vw, 6.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  font-weight: 900;
   margin-bottom: 28px;
   color: var(--text);
 }
@@ -128,13 +129,13 @@ body::before {
   padding: 18px 40px;
   background: var(--text);
   color: var(--bg);
-  font-family: 'Noto Sans KR', sans-serif;
+  font-family: 'Pretendard', sans-serif;
   font-size: 15px;
   font-weight: 700;
   border: none;
   cursor: pointer;
   border-radius: 2px;
-  letter-spacing: 0.03em;
+  letter-spacing: -0.01em;
   transition: background 0.2s, transform 0.1s;
 }
 .start-btn:hover { background: #333; transform: translateY(-2px); }
@@ -189,7 +190,7 @@ body::before {
   background: white;
   border: 1.5px solid var(--border);
   color: var(--text);
-  font-family: 'Noto Sans KR', sans-serif;
+  font-family: 'Pretendard', sans-serif;
   font-size: 14.5px;
   font-weight: 500;
   line-height: 1.6;
@@ -248,11 +249,13 @@ body::before {
 }
 
 .result-title {
-  font-family: 'Bebas Neue', cursive;
-  font-size: clamp(3.5rem, 10vw, 5.5rem);
-  line-height: 0.92;
-  letter-spacing: 0.03em;
+  font-family: 'Pretendard', sans-serif;
+  font-size: clamp(2.8rem, 10vw, 4.5rem);
+  line-height: 1.0;
+  letter-spacing: -0.03em;
+  font-weight: 900;
   margin-bottom: 12px;
+  white-space: pre-line;
 }
 
 .result-subtitle {
@@ -303,12 +306,15 @@ body::before {
   padding: 14px;
   background: var(--text);
   color: white;
-  font-family: 'Noto Sans KR', sans-serif;
+  font-family: 'Pretendard', sans-serif;
   font-size: 14px;
   font-weight: 700;
   border: none;
   cursor: pointer;
   border-radius: 4px;
+  transition: opacity 0.2s;
+  letter-spacing: -0.01em;
+}
   transition: opacity 0.2s;
   letter-spacing: 0.02em;
 }
@@ -340,7 +346,7 @@ body::before {
   background: white;
   border: 1.5px solid var(--border);
   border-radius: 6px;
-  font-family: 'Noto Sans KR', sans-serif;
+  font-family: 'Pretendard', sans-serif;
   font-size: 15px;
   color: var(--text);
   outline: none;
@@ -358,7 +364,7 @@ body::before {
 
 .form-fields { display: flex; flex-direction: column; gap: 18px; }
 .field-group { display: flex; flex-direction: column; gap: 7px; }
-.field-label { font-size: 13px; font-weight: 700; color: var(--text); letter-spacing: 0.02em; }
+.field-label { font-size: 13px; font-weight: 700; color: var(--text); letter-spacing: -0.01em; }
 .required { color: #c0392b; }
 .optional { font-weight: 400; color: var(--muted); font-size: 12px; }
 .field-input {
@@ -366,7 +372,7 @@ body::before {
   background: white;
   border: 1.5px solid var(--border);
   border-radius: 6px;
-  font-family: 'Noto Sans KR', sans-serif;
+  font-family: 'Pretendard', sans-serif;
   font-size: 15px;
   color: var(--text);
   outline: none;
@@ -387,10 +393,10 @@ body::before {
 
   <!-- INTRO -->
   <div class="screen active" id="screen-intro">
-    <div class="intro-eyebrow">Career Type Test · 11Q</div>
+    <div class="intro-eyebrow">Career Type Test · 7Q</div>
     <h1 class="intro-title">나의<br><em>직업</em><br>유형은?</h1>
     <p class="intro-body">
-      11개의 질문으로 나에게 맞는 커리어 방향을 알아보세요.<br>
+      7개의 질문으로 나에게 맞는 커리어 방향을 알아보세요.<br>
       4가지 유형 중 딱 하나의 결과가 나옵니다.
     </p>
     <div class="type-grid">
@@ -435,7 +441,7 @@ body::before {
   <!-- QUESTION -->
   <div class="screen" id="screen-question">
     <div class="q-header">
-      <div class="q-progress-text" id="q-num">Q1 / 11</div>
+      <div class="q-progress-text" id="q-num">Q1 / 7</div>
       <div class="q-progress-bar">
         <div class="q-progress-fill" id="q-fill" style="width:0%"></div>
       </div>
@@ -477,15 +483,6 @@ const questions = [
     ]
   },
   {
-    text: "시험 기간, 나의 공부 스타일은?",
-    options: [
-      { text: "핵심 개념과 출제 패턴을 분석해서 전략적으로 공부한다.", type: "consult" },
-      { text: "밤새 몰아치며 끝낸다, 위기에 강하다.", type: "startup" },
-      { text: "전 범위 꼼꼼히 정리하고 체계적으로 공부한다.", type: "corp" },
-      { text: "힘들어도 결과가 확실히 보상받는 과목이 제일 동기부여된다.", type: "finance" },
-    ]
-  },
-  {
     text: "나에게 일의 가장 큰 동기는?",
     options: [
       { text: "내 아이디어로 세상을 바꾸는 것", type: "startup" },
@@ -513,15 +510,6 @@ const questions = [
     ]
   },
   {
-    text: "교수님이 \"자유롭게 주제를 정하세요\"라고 하면, 나는…",
-    options: [
-      { text: "남들이 안 해본 독특한 주제에 도전한다.", type: "startup" },
-      { text: "데이터나 통계를 활용할 수 있는 주제를 고른다.", type: "finance" },
-      { text: "무난하고 검증된 주제로 안정적으로 간다.", type: "corp" },
-      { text: "여러 자료를 모아 가장 논리적인 주제를 고른다.", type: "consult" },
-    ]
-  },
-  {
     text: "학교 팀플에서 내가 자연스럽게 맡게 되는 역할은?",
     options: [
       { text: "자료 조사하고 내용 구성하는 역할", type: "consult" },
@@ -537,24 +525,6 @@ const questions = [
       { text: "내가 만든 것이 세상에 영향을 미치는 것", type: "startup" },
       { text: "사회적으로 인정받는 안정적인 커리어", type: "corp" },
       { text: "복잡한 문제를 풀었을 때의 지적 만족감", type: "consult" },
-    ]
-  },
-  {
-    text: "친구들이 나를 한 마디로 표현한다면?",
-    options: [
-      { text: "\"독하게 파고드는 애, 목표 세우면 끝까지 하는 애\"", type: "finance" },
-      { text: "\"믿음직하고 책임감 있는 애\"", type: "corp" },
-      { text: "\"아이디어 넘치고 행동력 있는 애\"", type: "startup" },
-      { text: "\"분석적이고 논리적인 애\"", type: "consult" },
-    ]
-  },
-  {
-    text: "갑자기 공모전 팀원 합류 요청이 왔다. 나는?",
-    options: [
-      { text: "재밌을 것 같으면 일단 하고 본다.", type: "startup" },
-      { text: "데이터 분석이나 수치 파트가 있으면 내가 맡겠다고 한다.", type: "finance" },
-      { text: "주제와 전략이 탄탄한지 먼저 살펴본다.", type: "consult" },
-      { text: "일정과 역할 분담부터 확인한다.", type: "corp" },
     ]
   },
   {
